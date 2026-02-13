@@ -1,0 +1,10 @@
+E001,Alice Johnson,Engineering,Software Developer,85000,2024-01-15
+E002,Bob Wilson,Marketing,Manager,95000,2024-01-10
+E003,Carol Davis,HR,Specialist,75000,2024-01-05
+E004,David Brown,Engineering,Senior Developer,105000,2024-01-12
+E005,Emma Thomas,Finance,Accountant,70000,2024-02-01
+E006,Michael Scott,Sales,Sales Manager,88000,2024-01-20
+E007,Sophia Miller,Engineering,QA Engineer,78000,2024-02-05
+E008,James Anderson,IT,System Administrator,92000,2024-01-18
+E009,Olivia Taylor,Marketing,Content Strategist,67000,2024-02-10
+E010,Liam Martinez,HR,HR Manager,98000,2024-01-25
